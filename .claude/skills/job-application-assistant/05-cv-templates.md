@@ -2,6 +2,14 @@
 
 <!-- SETUP: Profile statements and section ordering are personalized by running /setup -->
 
+## File Format: PDF, Not .docx (Deliberate Choice)
+
+Some ATS-strategy guides recommend submitting `.docx` instead of PDF, on the theory that certain ATS parsers handle `.docx` more reliably. This framework deliberately stays with LaTeX-compiled PDF instead:
+
+- Modern major ATS platforms (Greenhouse, Workable, Lever) parse PDF text layers reliably; PDF vs. `.docx` parsing gaps were more of an issue with older/legacy ATS software.
+- The mandatory compile-and-inspect loop (below) and the ATS text-layer verification step only work against a PDF - they are what catches broken layouts and unreadable contact details before submission, which a hand-edited `.docx` has no equivalent safeguard for.
+- If a specific posting explicitly requires `.docx` (rare, but it happens), tell the user before drafting - producing an equivalent `.docx` is a manual step outside this framework's LaTeX pipeline, not something to silently substitute.
+
 ## Template: LaTeX moderncv (Banking Style)
 
 All CVs use the moderncv LaTeX package with the "banking" style and "blue" color scheme.
@@ -106,11 +114,14 @@ Write 5-7 lines that function as an "elevator pitch": a concise, compelling intr
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Cyber Security Consultant / GRC / Risk roles:**
+> Cyber Security Consultant with 3+ years' experience delivering cyber risk assessments, security audits, and compliance advisory (ISO27001, GDPR, NIST CSF) in a regulated insurance environment. Combines governance, risk and compliance expertise with hands-on vulnerability management and penetration-test scoping, translating technical findings into board- and stakeholder-facing recommendations. MSc in Cybersecurity (University of Chester).
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Cyber Security Analyst / SOC / Incident Response roles:**
+> Cyber Security Analyst with a track record of leading incident response end-to-end, including third-party supply chain breaches, and deputising for a Security Manager while supervising team members. Strong background in supply chain due diligence, network security controls, and technical penetration-test leadership across a group-wide security function. MSc in Cybersecurity (University of Chester).
+
+**For senior/leadership-leaning roles (Head of Security / CISO-track, Security Manager):**
+> Cyber Security professional progressing toward security leadership, with experience deputising for a Security Manager, supervising team members, and owning technical advisory across GRC, incident response and vulnerability management. Brings a compliance-first approach (ISO27001, PCI, NIST CSF) combined with the ability to translate cyber risk into business-facing decisions.
 
 ### Core Competencies / Skills Section (Best Practice)
 Reorder and emphasize based on the role. Use bold category labels.
@@ -173,6 +184,18 @@ Cut content — do not compress geometry or `\vspace`. See "Relevance-weighted c
 
 **Problem: content finishes early on page 2 (feels thin)**
 Restore the highest-relevance item that was previously cut — a CV that ends mid-page 2 looks incomplete.
+
+## ATS Keyword & Structure Strategy (Best Practice)
+
+These tactics come from real-world ATS-beating application strategies (Greenhouse, Workable, Lever). They sharpen keyword matching on top of the honesty rule below - they never override it.
+
+- **Verbatim over paraphrase, but only where true.** When the posting's exact phrase describes something the candidate genuinely did, use that exact phrase rather than a synonym - ATS matching and recruiter skim-reading are both literal. This is already required by the ATS Parseability keyword-coverage check below; the addition here is to apply it proactively while drafting, not just as a post-hoc check.
+- **Mirror the posting's own category structure where it's a genuine fit.** If a job description groups its requirements under named headers (e.g. "Data Strategy & Leadership", "Data Governance & Quality"), and the candidate's Core Competencies genuinely map to those categories, consider using matching or clearly parallel labels instead of generic ones. Don't force a match - a category the candidate's experience doesn't actually cover should stay out rather than be stretched to fit a heading.
+- **Include both acronym and full term** for key technical/framework terms where the posting uses one or the other (e.g. "Governance, Risk \& Compliance (GRC)", "ISO27001 (Information Security Management)"), so both forms are matchable.
+- **Values-alignment section (optional, use only when the posting states explicit company values).** If a posting or company page names specific values, add a short block mapping 2-4 of the candidate's genuine strengths to those exact value words, with a concrete piece of evidence per value - not a restatement of the value itself. Omit entirely for postings that don't state values; never fabricate alignment.
+- **Job title alignment (use carefully - this changes a factual field, not just phrasing).** If the posting's title differs from the candidate's actual title but the role is genuinely equivalent in seniority and duties, consider using the posting's title as the CV entry's headline for that role. Apply the same interview-backtrack test from `03-writing-style.md`: only do this if the candidate could comfortably explain the substitution in an interview without backtracking, and flag the substitution to the user before finalizing rather than applying it silently.
+- **Quantify everything the profile actually supports.** For every bullet, look for a number that is already true: scale (records, users, sites), percentage change, timeframe, team/department size. Never estimate or invent a figure that isn't in the candidate's profile - an honestly qualitative bullet beats a fabricated number.
+- **State logistics proactively.** If location, remote/hybrid availability, relocation willingness, or work authorization would otherwise be a recruiter's first question, add one line under Additional Information (or fold into the profile statement) stating it - taken from the candidate's actual constraints in `CLAUDE.md`, never assumed.
 
 ## ATS Parseability
 

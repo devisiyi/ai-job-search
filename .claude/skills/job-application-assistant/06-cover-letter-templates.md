@@ -164,6 +164,26 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 - [ ] Salutation is appropriate (named person if possible)
 - [ ] Headline is engaging and specific, not generic
 
+## "Message to Hiring Team" / Optional Free-Text Fields (Best Practice)
+
+Many application portals (Greenhouse, Workable, Lever) include an optional free-text field ("Message to the hiring team", "Anything else you'd like to add?"). Always fill it in when present, even when marked optional - it's another chance to be read by a human and to surface keywords. Offer to draft one whenever the job posting or the user mentions such a field.
+
+Condense the full cover letter to 200-300 words covering:
+- Genuine interest in this specific company (one sentence, non-generic)
+- 2-3 of the posting's key technical/competency requirements, using the same verified claims as the cover letter
+- One specific reference to something in the job description (a responsibility, a stated value, a named project)
+- Availability/location if relevant (matching what's stated in `CLAUDE.md`)
+
+Never introduce a claim here that isn't already backed elsewhere in the CV or cover letter - this is a condensation, not a new source of content.
+
+## Salary Expectations (Best Practice)
+
+When an application form asks for salary expectations:
+- Give a **range**, not a single number (e.g. "£XX,000-£YY,000"), sized realistically for the role/location/seniority
+- Respect the candidate's stated salary floor in `CLAUDE.md` (see Deal-breakers) as the bottom of the range
+- If the posting states its own range, position the candidate's answer in the upper-middle of it - not at the very top or bottom
+- If market data isn't available, say so honestly rather than guessing a precise figure with false confidence
+
 ## Submission Guidelines (Best Practice)
 - Submit only the documents the employer requests
 - Export as PDF to preserve formatting

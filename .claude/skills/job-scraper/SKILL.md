@@ -135,9 +135,11 @@ Present new jobs in a table sorted by fit (high first):
 
 Found X new positions (Y high, Z medium, W low match).
 
-| # | Fit | Title | Company | Location | Deadline | URL |
-|---|-----|-------|---------|----------|----------|-----|
-| 1 | High | ... | ... | ... | ... | [Link](...) |
+| # | Fit | Title | Company | Location | Posted | Deadline | URL |
+|---|-----|-------|---------|----------|--------|----------|-----|
+| 1 | High | ... | ... | ... | ... | ... | [Link](...) |
+
+Flag any posting from the last 24-48h (e.g. "posted today", "few hours ago") as **time-sensitive** - many companies review on a rolling basis, and early applicants get more attention before recruiter fatigue sets in.
 
 ### High-Match Highlights
 For each high-match job, add 2-3 bullet points:
@@ -167,3 +169,4 @@ If the user decides to apply to any job, add a row to `job_search_tracker.csv`.
 4. **Only open positions.** Skip postings with expired deadlines or those marked as closed.
 5. **Be efficient with detail fetches.** Don't run `detail` or WebFetch on every search hit — pre-filter by title/snippet, then fetch only promising matches.
 6. **Parallel searches.** Run portal CLI searches in parallel; use WebSearch only for gaps the CLIs don't cover.
+7. **Flag time-sensitive postings.** Note postings from the last 24-48h so the user can prioritize applying to them quickly.

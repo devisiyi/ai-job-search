@@ -17,7 +17,7 @@ When the user provides a job posting (URL or text), follow this workflow:
 
 ### Step 1: Research & Evaluate Fit
 - Fetch the job posting content (use WebFetch for URLs)
-- Analyze the posting for required competencies, keywords, and priorities
+- Analyze the posting for required competencies, keywords, and priorities. Note the posting's exact phrasing for key requirements and any named category headers (e.g. "Data Governance & Quality") and any explicitly stated company values - these get reused verbatim in Steps 2/3 wherever truthfully applicable (see the ATS Keyword & Structure Strategy in `05-cv-templates.md`)
 - Research the company (website, LinkedIn, mission, recent news)
 - Score the posting against the candidate's profile using the framework in `04-job-evaluation.md`
 - Present the evaluation table and verdict

@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for David B. Olusiyi
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for David B. Olusiyi, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,65 +16,77 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Name:** David B. Olusiyi
+- **Location:** Gloucester, United Kingdom (commutable to Gloucester/Gloucestershire; open to fully remote and hybrid roles UK-wide)
+- **Languages:** English (fluent)
+- **Status:** Currently employed as Cyber Security Consultant at Ecclesiastical Insurance; actively seeking new opportunities; 8 weeks' notice period
+- **LinkedIn headline:** "Cyber Security Consultant | GRC, Incident Response, Vulnerability Management & Penetration Testing"
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **MSc in Cybersecurity** (2022) - University of Chester
+- **BTech in Physics/Electronics** (2016) - Federal University of Technology, Minna
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Cyber Security Consultant** (Feb 2025 - Present) - **Ecclesiastical Insurance** (Gloucester, UK)
+  - Delivers cyber risk assessments, security audits, vulnerability assessments and penetration testing for clients
+  - Develops cybersecurity strategy aligned to business needs; advises on ISO27001, GDPR and NIST compliance; authors security standards and policies
+  - Integrates SIEM/SOC and vulnerability scanning into IT services; delivers security awareness training to clients and internal stakeholders; produces risk reports with mitigation recommendations
+- **Cyber Security Analyst** (Jul 2022 - Jan 2025) - **Ecclesiastical Insurance** (Gloucester, UK)
+  - Led cyber incident response end-to-end (first notification through resolution), including third-party supply chain breaches and internal incidents
+  - Deputised for the Security Manager, supervising team members; led technical penetration-test advice and scoping across the group
+  - Performed supply chain and key-supplier due diligence; delivered network security services (IDS/IPS, firewalls, proxy, VPN) and DLP participation across the business
+- **IT Support** (Jun 2020 - Dec 2020) - **Digital Passion Ltd** (UK)
+  - First point of contact for data-related customer and client queries via email and telephone
+  - Entered and verified customer records/orders; investigated and rectified system errors; data input/manipulation in Excel and Access; ensured Data Protection Act compliance
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Cyber risk assessment and risk management, vulnerability management, penetration testing, security operations and incident response (SIEM, SOC, threat intelligence)
+- **Secondary:** Governance, Risk & Compliance (GRC); PCI and ISO27001 compliance; NIST CSF; security policy and standards authoring; network security (IDS/IPS, firewalls, proxy, VPN); data loss prevention (DLP)
+- **Domain:** Insurance-sector cybersecurity; supply chain risk management; security awareness training and stakeholder advisory
+- **Software:** SIEM/SOC tooling, vulnerability scanning platforms, Microsoft Excel and Access
 
 ### Certifications
 <!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **ITIL v4 Foundation in IT Service Management** - completed Jan 2023
+- **The Definitive GRC Analyst Master Class** - completed Nov 2022
+- **Cybersecurity with Cloud Computing** - completed Apr 2022
+- **Programming for Everybody - Getting Started with Python** - completed Dec 2018
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None currently.
 
 ### Awards
 <!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- None currently.
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+No formal assessment (PI/DISC/Myers-Briggs) on file yet. The traits below are *inferred from CV content only* - treat as provisional until reviewed or replaced with a real assessment via `/setup --section behavioral`:
+- **Takes ownership under pressure** - led cyber incident response end-to-end, including third-party supply chain breaches *[inferred]*
+- **Comfortable stepping into leadership** - deputised for the Security Manager and supervised team members *[inferred]*
+- **Cross-functional communicator** - regularly advises project and IT teams, and delivers security awareness training to non-specialist stakeholders *[inferred]*
+- **Strengths:** structured, compliance-minded execution (frameworks, policy authoring, audits); translating technical risk into business-facing recommendations *[inferred]*
+- **Growth areas:** not yet captured
+- **Thrives in:** not yet captured
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Building and leading cybersecurity strategy end to end, progressing toward a Head of Security / CISO track
+- Further detail not yet captured - ask if useful for sharper tailoring
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Insurance / Financial Services: natural strength given current experience at Ecclesiastical Insurance; no specific target companies named
+- Open to other sectors: no sector restriction stated; no specific target companies named
 
 ### Deal-breakers
 <!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Fully on-site-only roles (no remote/hybrid flexibility)
+- Roles requiring on-call duties
+- Base salary below £50,000
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

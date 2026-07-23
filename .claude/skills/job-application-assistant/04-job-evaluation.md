@@ -16,9 +16,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Cyber risk assessment & management, vulnerability management, incident response (SIEM/SOC, threat intelligence), penetration testing advisory/scoping, GRC (ISO27001, PCI, NIST CSF), security policy/standards authoring, supply chain risk management, security awareness training
+**Moderate match areas:** Network security engineering (IDS/IPS, firewalls, proxy, VPN) - advisory-level rather than hands-on build/config; DLP; cloud security (one certification, no listed production experience); Python/scripting (foundational course only, no professional use recorded)
+**Weak match areas:** Hands-on penetration testing execution (CV shows scoping/advisory/lead, not confirmed hands-on tester certifications like OSCP/CEH); people management as a formal reporting line (deputising experience, not a permanent management title); cloud-native security architecture
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -30,9 +30,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Cyber Security Consultant/Analyst roles, GRC Analyst, Cyber Risk Consultant, Information Security Analyst, Vulnerability Manager - direct 3+ years in insurance-sector cybersecurity
+**Moderate:** Threat Intelligence Analyst (covered by incident response + SIEM/SOC exposure, not a dedicated TI role); SOC Analyst; Security/Compliance roles outside insurance (transferable frameworks, new-sector ramp-up expected)
+**Entry-level:** Head of Security / CISO track roles - the stated long-term career goal, but current experience is Analyst/Consultant level, not yet leadership-title level; these roles should be evaluated as "moderate-to-weak" experience match today with a note that they are the target trajectory, not a current-fit gap
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -47,9 +47,12 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
+- Within commute range of Gloucester/Gloucestershire: PASS
+- Remote or hybrid, anywhere in the UK: PASS
+- Fully on-site only (no remote/hybrid option): FAIL (deal-breaker)
+- Requires on-call duties: FAIL (deal-breaker)
 - Requires relocation: FAIL (deal-breaker)
+- Base salary below £50,000: FAIL (deal-breaker) - if a posting doesn't state salary, flag as unknown rather than assuming pass
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -63,19 +66,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Progress toward a Head of Security / CISO track
+- Build breadth across GRC, incident response, and technical advisory (already underway) toward eventual security leadership
+- Not yet fully detailed - refine with `/setup --section experience` or in conversation as priorities sharpen
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+- Tasks that energize: not yet captured in detail - infer cautiously from CV emphasis on leading incident response, deputising for the Security Manager, and cross-functional advisory work
+- Tasks that drain: not yet captured
+- Non-task factors: not yet captured (leadership style, department culture, company values, degree of autonomy) - ask when evaluating a specific posting if it materially affects the recommendation
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Currently employed (Ecclesiastical Insurance), actively looking to move, 8 weeks' notice period; minimum acceptable base salary £50,000
+- **Flexibility**: Open to remote and hybrid roles UK-wide; will not accept fully on-site-only roles or roles requiring on-call duties
+- **Professional development**: Growth priorities not yet fully detailed beyond the CISO/Head of Security trajectory
 
 ### 6. Salary Benchmark (Optional)
 
